@@ -1,0 +1,772 @@
+*
+{ 
+    margin: 0 ;
+}
+.top1
+{ 
+    width: 100%;
+    height: 60px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #FFFFFF;
+  
+}
+.war1
+{ 
+    width: 100px;
+    height: 60px;
+    margin-top: 9px;
+
+}
+.war2
+{ 
+    width: 200px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #AFACC9;
+    /* box-shadow: 5px 5px 5px 1px grey; */
+    border-radius: 15px 15px 15px 15px;
+}
+.war2:hover
+{ 
+    box-shadow: 5px 5px 5px 1px grey;
+    color: #2D2D2D;
+}
+.war3
+{ 
+    width: 350px;
+    height: 60px;
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+}
+.war4
+{ 
+    width: 200px;
+    height:50px;
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+    font-size: 20px;
+    border-radius: 15px 15px 15px 30px; 
+    /* box-shadow: 5px 1px 5px grey; */
+    background-color: #37d890;
+}
+.war4:hover
+{ 
+    border:0px solid grey;
+    background-color: chartreuse;
+    border-radius: 15px 15px 15px 30px;
+    width: 200px;
+    height: 50px;
+    border-bottom:chartreuse;
+    box-shadow: 5px 1px 5px grey;
+}
+.war5
+{ 
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color:#37d890;
+    border-radius: 15px 15px 15px 30px;
+    justify-content: center;
+    /* box-shadow: 5px 1px 5px grey; */
+}
+.war6
+{ 
+    width: 200px;
+    height: 60px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+.war5:hover
+{ 
+    border:0px solid grey;
+    background-color: chartreuse;
+    border-radius: 15px 15px 15px 30px;
+    width: 200px;
+    height: 50px;
+    border-bottom:chartreuse;
+    box-shadow: 5px 1px 5px grey;
+}
+.top2
+{ 
+    width: 100%;
+    height: 40px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #FFFFFF;
+
+}
+.big1
+{ 
+    font-size: 21px;
+    color: #8682A7;
+    gap: 120px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.big1 a:hover
+{ 
+    color: darkgoldenrod;
+}
+.run:hover
+{ 
+    color:darkorange;
+}
+.top3
+{ 
+    width: 100%;
+    height: 700px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #F5F4FF;
+}
+.big2
+{
+    width:45%;
+    height:520px;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 55px;
+    color: #2D2D2D;
+    text-align: center;
+    margin-top: 50px;
+}
+.big3
+{ 
+    width: 470px;
+    height: 150px;
+    text-align: center;
+    font-size: 20px;
+    margin: auto;
+    font-weight: 400;
+    margin-top: 60px;
+    border-radius: 50px;
+    color: #8682A7;
+    border-color: #2D2D2D;
+    /* box-shadow: 5px 15px 15px 5px grey; */
+}
+.big3:hover
+{ 
+    box-shadow: 5px 15px 15px 5px grey;
+    color: #2D2D2D  ;
+}
+.kim
+{ 
+    width: 500px;
+    height:54px;
+    color: grey;
+    background-color: #F5F4FF;
+    border:1px solid grey;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 52px 10px 50px 0px;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* box-shadow: 5px 5px 5px 1px grey; */
+}
+.kim:hover
+{ 
+    width: 500px;
+    min-height: 53px;
+    background-color:powderblue;
+    border:1px solid grey;
+    border-radius: 50px 10px 50px 0px;
+    color: #2D2D2D; 
+    box-shadow: 5px 5px 5px 1px grey;
+}
+.back
+{ 
+    width: 250px;
+    min-height: 45px;
+    background-color:#5B45FF;
+    color: white;
+    border:0px solid grey;
+    border-radius: 50px 10px 50px 0px;
+}
+.back:hover
+{ 
+    border-bottom: #2D2D2D;
+    background-color:#2DBC7C;
+}
+.grok1
+{ 
+    width: 100%;
+    height: 90px;
+    background-color:#F5F4FF;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+.grok2
+{ 
+    width: 20%;
+    height: 70px;
+    display: flex;
+    color: #6D698C;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 30px;
+    background-color: #FFFFFF;
+}
+.grok2:hover
+{ 
+    background-color:aqua;
+    color: black;
+    box-shadow: 5px 5px 5px 1px grey;
+}
+.void
+{
+    width: 100%;
+    height: 300px;
+    background-color: #F5F4FF;
+    display: flex;
+}
+.void2
+{ 
+    width: 50%;
+    height: 100px;
+    font-size: 45px;
+    font-weight: 700;
+    color: #2D2D2D;
+    text-align: center;
+    margin: auto;
+}
+.Kali
+{ 
+    width: 100%;
+    height: 600px;
+    background-color: #F5F4FF;
+    display: flex;
+    align-items: center;
+}
+.Kali3
+{ 
+    font-weight: 200;
+    font-size: 20px;
+    color: #2D2D2D;
+    width: 700px;
+    height: 600px;
+    text-align: center;
+}
+.kali4
+{ 
+    width: 600px;
+    height: 300px;
+    background-color: #F5F4FF;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    color: #6D698C;
+    font-size: 18px;
+    font-weight: 200;
+    
+}
+.kali5
+{ 
+    width: 280px;
+    height: 200px;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.43px;
+     /* box-shadow: 5px 5px 5px 1px grey; */
+}
+.kali6
+{ 
+    width: 280px;
+    height: 200px;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.43px;
+     /* box-shadow: 5px 5px 5px 1px grey; */
+
+}
+.kali7
+{ 
+    width: 500px;
+    height: 80px;
+    margin: auto;
+    margin-top: 50px;
+    font-size: 20px;display: flex;
+    align-items: center;
+    color: #2D2D2D;
+    font-weight: 100;
+    /* box-shadow: 5px 5px 5px 1px grey; */
+}
+.kali5:hover
+{ 
+    box-shadow: 5px 5px 5px 1px grey;
+}
+.kali6:hover
+{ 
+    box-shadow: 5px 5px 5px 1px grey;
+}
+.Linux
+{ 
+    width: 100%;
+    height: 50px;
+    background-color:#F5F4FF ; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Linux1
+{ 
+    width: 40%;
+    height: 50px;
+    font-size: 20px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: #6D698C;
+    font-weight: 200;
+}
+.Windows
+{ 
+    width: 100%;
+    height: 350px;
+    background-color: #F5F4FF;
+    display: flex;
+    align-items: center; 
+    justify-content:space-evenly;   
+}
+.Windows2
+{ 
+    width: 300px;
+    height: 250px;
+    border-radius: 30px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 200;
+    color: #6D698C;
+}
+.Windows2:hover
+{ 
+    box-shadow: 5px 5px 5px 1px grey; 
+}
+.Apple
+{ 
+    width: 100%;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    background-color:#F5F4FF;
+    gap: 150px;
+    justify-content: center;
+
+}
+.apple2
+{ 
+    width: 800px;
+    height: 600px;
+    font-size: 30px;
+    font-weight: 400;
+    color: #2D2D2D;
+    text-align: center;
+}
+.apple3
+{ 
+    
+    width: 600px;
+    height: 50px;
+    font-size: 18px;
+    font-weight: 200;
+    color:#2D2D2D ;
+    margin: auto;
+    text-align: center;
+    margin-top: 20px;
+}
+.apple4
+{ 
+    display: flex;
+    justify-content:space-evenly;
+    width: 700px;
+    height: 140px;
+    align-items: center;
+    margin-top: 50px;
+}
+.apple5
+{ 
+    font-size: 16px;
+    width: 45%;
+    height: 100%;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.apple6
+{ 
+    font-size: 16px;
+    width: 45%;
+    height: 100%;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.apple5:hover
+{ 
+    box-shadow: 5px 5px 5px 1px grey; 
+}
+.apple6:hover
+{ 
+    box-shadow: 5px 5px 5px 1px grey; 
+}
+.apple7
+{ 
+    width: 100%;
+    height: 70px;
+    font-size: 18px;
+    font-weight: 200;
+    color: #2D2D2D;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.Google1
+{ 
+    width: 100%;
+    height: 600px;
+    display: flex;
+    background-color: #7967FF;
+    justify-content: space-around;
+}
+.google2
+{ 
+    width: 40%;
+    height: 600px;
+    font-size: 44px;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-align: center;
+}
+.google3
+{ 
+    width: 100%;
+    height: 20px;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 300;
+    margin-top: 30px;
+}
+.google4
+{ 
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+   
+}
+.google5
+{ 
+    font-size: 16px;
+    font-weight: 400;
+    flex-direction: column;
+    width: 45%;
+    height: 100%;
+    text-align: center;
+    border-radius: 50px 10px 50px 0px;
+    background-color: white;
+}
+.google6
+{ 
+    font-size: 16px;
+    font-weight: 400;
+    flex-direction: column;
+    width: 45%;
+    height: 100%;
+    text-align: center;
+    border-radius: 50px 10px 50px 0px;
+    background-color: white;
+}
+.all
+{ 
+    width: 100%;
+    height: 100%;
+    border-radius: 50px 10px 50px 0px;
+    border: none;
+    text-align: center;
+    font-size: 14px;
+}
+.all:hover
+{ 
+   box-shadow: 5px 5px 5px 1px black; 
+}
+.agan
+{ 
+    width: 100%;
+    height: 20px;
+    font-size: 16px;
+    margin-top: 40px;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-around;
+}
+.google10
+{ 
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin: auto;
+    margin-top: 20px;
+}
+.google7
+{
+    font-size: 16px;
+    font-weight: 400;
+    flex-direction: column;
+    width: 45%;
+    height: 100%;
+    text-align: center;
+    border-radius: 50px 10px 50px 0px;
+
+}
+.google8
+{
+    font-size: 18px;
+    font-weight: 400;
+    flex-direction: column;
+    width: 45%;
+    height: 100%;
+    text-align: center;
+    border-radius: 50px 10px 50px 0px;
+    background-color: #2DBC7C;
+    color: #FFFFFF;
+}
+.google8:hover
+{ 
+     box-shadow: 5px 5px 5px 1px black; 
+}
+.Max1
+{
+    width: 50%;
+    height: 100px;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    color: #2D2D2D;
+    margin: auto;
+    line-height: 50px;
+}
+.Max2
+{ 
+    width: 100%;
+    height: 200px;
+    background-color: #F5F4FF;
+    display: flex;
+    align-items: center;
+}
+.Max3
+{ 
+    height: 50px;
+    width: 100%;
+    background-color: #F5F4FF;
+}
+.Max4
+{ 
+    font-size: 20px;
+    font-weight: 400;
+    color: #6D698C;
+    width: 40%;
+    height: 100%;
+    margin: auto;
+    text-align: center;
+}
+.Min1
+{
+    width: 100%;
+    height: 500px;
+    background-color:#F5F4FF;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.min2
+{
+    font-weight: 400;
+    font-size: 16px;
+    color: #2D2D2D;
+    width: 17%;
+    height: 330px;
+    border-radius: 30px;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+.min2:hover
+{ 
+    box-shadow: 5px 5px 5px 1px black;
+}
+.kill1
+{ 
+    width: 100%;
+    height: 150px;
+    background-color: #F5F4FF;
+    text-align: center;
+}
+.kill2
+{ 
+    font-size: 16px;
+    line-height: 25px;
+    color: #6D698C;
+    width: 600px;
+    height: 60%;
+    text-align: center;
+    margin: auto;
+}
+.kill3
+{ 
+    width: 230px;
+    height: 50px;
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 500;
+    color: #FFFFFF;
+    margin: auto;
+    background-color:#EF584E;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 70px 10px 70px 0px;
+}
+.kill3:hover
+{ 
+    box-shadow: 5px 5px 5px 1px black;
+}
+.Android
+{ 
+    width: 100%;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #F5F4FF;
+}
+.android2
+{ 
+    width: 80%;
+    height: 600px;
+    background-color:#EAE7FF;
+    border-radius: 40px 40px 200px 40px ;
+    display: flex;
+    justify-content: space-evenly;
+}
+.android6
+{ 
+    font-size: 35px;
+    font-weight: 700;
+    width: 256px;
+    height: 200px;
+    color: #2D2D2D;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    line-height: 32px;
+    letter-spacing: 0.33px;
+}
+.android4
+{ 
+    width: 480px;
+    height: 500px;
+    margin-top: 50px;
+}
+.android5
+{ 
+    font-size: 18px;
+    font-weight: 40px;
+    color: #2D2D2D;
+    line-height: 20px;
+}
+.Boys
+{ 
+    width: 100%;
+    height: 200px;
+    background-color: #F5F4FF;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.boys2
+{
+    width: 750px;
+    height: 200px;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 46px;
+    color: #2D2D2D;
+    text-align: center;
+}
+.boys3
+{ 
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: #F5F4FF;
+  
+}
+.boys4
+{
+    height: 250px;
+    width: 30%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 20px;
+    flex-wrap: wrap;
+    background-color: #FFFFFF;
+}
+.boys6
+{ 
+    font-size: 23px;
+    font-weight: 500;
+    color: #2D2D2D;
+    width: 300px;
+    height: 30px;
+  
+   
+}
+.boys7
+{ 
+    font-size: 18px;
+    font-weight: 400px;
+    width: 400px;
+    height: 70px;
+    color: #6D698C;
+    
+}
+.boys4:hover
+{ 
+    box-shadow: 5px 5px 5px 1px black;
+}
